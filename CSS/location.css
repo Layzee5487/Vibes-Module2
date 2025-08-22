@@ -8,11 +8,6 @@ body {
     height: 100vh;
 }
 
-header {
-    position: sticky;
-    top: 0;
-}
-
 nav {
     display: flex;
     justify-content: space-between;
@@ -33,6 +28,7 @@ nav a {
     font-size: 48px;
     font-weight: bold;
     text-shadow: 4px 4px 4px #A7397A;
+    text-decoration: none;
 }
 
 nav ul {
@@ -44,7 +40,7 @@ nav ul {
 nav ul li a {
     text-decoration: none;
     color: #000000;
-    font-size: 18px;
+    font-size: 24px;
 }
 
 nav ul li a:hover {
@@ -100,37 +96,79 @@ nav ul li a:hover {
     }
 }
 
+h1, h2, h3, p {
+    color: #fdfefc;
+    text-shadow: 4px 4px 4px #A7397A;
+    font-family: 'jua', sans-serif;
+}
+
 h1 {
-    color: #FDFEFC;
-    text-align: center;
-    font-size: 64px;
-    margin-top: 20px;
-    font-family: 'jua', sans-serif;
-    text-shadow: 2px 2px 4px #A7397A;
+    font-size: 42px;
 }
-
-.events-container {
+h2 {
+    font-size: 32px;
+}
+section {
     display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    margin-top: 20px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 30px auto;
 }
 
-.event-image {
-    width: 315px;
-    height: 472px;
-    border-radius: 30px;
-}
-
-.event-details {
-    color: #FDFEFC;
-    font-family: 'jua', sans-serif;
+#map {
     text-align: center;
-    width: 275px;
-    height: 175px;
-    border-radius: 30px;
+    margin: 20px auto;
     background-color: #222222;
-    padding: 20px;
+    border: 2px solid #222222;
+    border-radius: 30px;
+    width: 768px;
+    padding-bottom: 30px;
+    margin-top: 30px;
+}
+
+
+iframe {
+    border-radius: 40px;
+    box-shadow: 12px 8px 12px #A7397A;
+}
+
+iframe:hover {
+    animation: pulse 2s;
+    box-shadow: 0 0 20px teal;
+}
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1); /* Original size */
+      }
+      50% {
+        transform: scale(1.1); /* Slightly larger */
+      }
+      100% {
+        transform: scale(1); /* Back to original size */
+      }
+    }
+
+    #info {
+        text-align: center;
+    }
+
+    table, th, td {
+    width: 500px;
+    border: 1px solid #FDFEFC;
+    border-collapse: collapse;
+    color: #fdfefc;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+td {
+    text-align: center;
+}
+
+tr:hover {
+    background-color: #A7397A;
 }
 
 footer {
@@ -169,14 +207,16 @@ footer {
 }
 
 @media screen and (max-width: 768px) {
-    .events-container {
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-    }
-    .event-image, .event-details {
+    #map {
         width: 90%;
-        margin-bottom: 20px;
+    }
+
+    iframe {
+        width: 80%;
+        height: auto;
+    }
+
+    table {
+        width: 90%;
     }
 }
