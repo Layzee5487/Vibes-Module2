@@ -9,7 +9,7 @@
 <body>
         <header>
         <nav>
-            <div class="logo"><a href="#home">VIBES</a></div>
+            <div class="logo"><a href="/HTML/index.html">VIBES</a></div>
             <!-- Use checkbox to make toggle menu-->
             <input type="checkbox" id="toggle-menu">
             <label for="toggle-menu" class="menu-icon">&#9776;</label>
@@ -22,5 +22,28 @@
             </ul>
         </nav>
     </header>
+    <main>
+        <section id="contact-form">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you! Whether you have questions about our events, menu, or just want to say hi, feel free to reach out.</p>
+            <form action="#" method="post">
+                <fieldset>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </fieldset>
+                <fieldset id="message-fieldset">
+                    <label for="message">Message:</label></br>
+                    <textarea id="message" name="message" rows="5" placeholder="Start typing here..." required></textarea></br>
+                    <button type="submit">Send Message</button>
+                </fieldset>
+            </form>
+        </section>
+        <section id="cheers">
+            <img id="img-cheers" src="/Images/cheers.jpg" alt="Two People Clinking Glasses" class="contact-image" width=600 height=400>
+            <h2>Hope to see you soon!</h2>
+        </section>
+    </main>
 </body>
 </html>

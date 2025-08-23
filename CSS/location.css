@@ -138,23 +138,23 @@ iframe:hover {
     box-shadow: 0 0 20px teal;
 }
 
-    @keyframes pulse {
-      0% {
-        transform: scale(1); /* Original size */
-      }
-      50% {
-        transform: scale(1.1); /* Slightly larger */
-      }
-      100% {
-        transform: scale(1); /* Back to original size */
-      }
-    }
+@keyframes pulse {
+  0% {
+    transform: scale(1); /* Original size */
+  }
+  50% {
+    transform: scale(1.1); /* Slightly larger */
+  }
+  100% {
+    transform: scale(1); /* Back to original size */
+  }
+}
 
-    #info {
-        text-align: center;
-    }
+#info {
+    text-align: center;
+}
 
-    table, th, td {
+table, th, td {
     width: 500px;
     border: 1px solid #FDFEFC;
     border-collapse: collapse;
